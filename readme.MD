@@ -1,10 +1,10 @@
 # Datacenter Energy Forecasting Analysis
 
-### 📊 Interactive Machine Learning Notebook
+### Interactive Machine Learning Notebook
 
 This notebook provides an end-to-end framework for analyzing and predicting datacenter power consumption. It transforms raw sensor data into actionable insights and deployment-ready machine learning models.
 
-## 🚀 How to Use This Notebook
+## How to Use This Notebook
 
 1. **Environment Setup**: Ensure you have the required libraries installed (`pandas`, `seaborn`, `sklearn`, `joblib`).
 2. **Data Placement**: Place your `synthetic_datacenter_energy_data.csv` in the same directory as this `.ipynb` file.
@@ -13,7 +13,7 @@ This notebook provides an end-to-end framework for analyzing and predicting data
 
 ---
 
-## 🔍 Key Analysis Phases
+## Key Analysis Phases
 
 ### 1. Data Cleaning & EDA
 
@@ -33,7 +33,7 @@ The final cells export the **Best Model** so it can be used in a real-time dashb
 
 ---
 
-## 📦 Required Dependencies
+## Required Dependencies
 
 ```python
 import pandas as pd
@@ -48,7 +48,7 @@ import joblib
 
 ---
 
-## 💡 Quick Summary of Results
+## Quick Summary of Results
 
 Once you run the notebook, check the **Model Performance Comparison** table.
 
